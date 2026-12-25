@@ -1,0 +1,21 @@
+[[source]]
+url = "https://pypi.org/simple"
+verify_ssl = true
+name = "pypi"
+
+[packages]
+chromadb = "*"
+fastapi = "*"
+langchain-core = "*"
+langchain-google-genai = "*"
+pymongo = "*"
+streamlit = "*"
+python-dotenv = "*"
+uvicorn = "*"
+pydantic = "*"
+sentence-transformers = "*"
+
+[dev-packages]
+
+[requires]
+python_version = "3.11"
